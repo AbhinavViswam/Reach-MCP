@@ -9,7 +9,6 @@ android/.kotlin/
 # Windows (.NET)
 windows/**/bin/
 windows/**/obj/
-windows/publish/
 *.user
 .vs/
 # Bench results and logs
